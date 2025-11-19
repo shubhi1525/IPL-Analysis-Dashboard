@@ -29,20 +29,7 @@ This Power BI Dashboard captures the complete history of the *Indian Premier Lea
 5. *Visual Comparisons*  
    Comparative charts and trends for teams and players.
 
----
 
-## 🎥 Demo
-
-A short walkthrough video demo is available to help you navigate the dashboard effectively.
-
-> 📽 *Watch the Video Demo*  
-> 
-
-https://github.com/user-attachments/assets/e05d8312-59a0-4161-b38c-a5c0ffea6aa4
-
-
-
----
 
 ## 📈 Visualizations Included
 
@@ -62,10 +49,9 @@ This IPL Dashboard showcases the thrilling journey of the Indian Premier League 
 
 ## 🧑‍💻 Author
 
-*Prathviraj Chavan*  
+*Shubhi Upadhyay*  
 🎓 TYBCA - Data Science, Sri Balaji University, Pune  
-📧 mr.prathvirajchavan@gmail.com  
-🔗 [GitHub Profile](https://github.com/prathvichavan)
+📧 shubhiupadhyay1516@gmail.com
 
 ---
 
